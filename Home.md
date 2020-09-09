@@ -3,4 +3,4 @@
 
 * [[Vision Statement]]
 * [[Requirements]]
-* [[KU Polls Feature]]
+* [[KU Polls Features]]
