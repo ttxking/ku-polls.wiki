@@ -1,14 +1,14 @@
 # Iteration 1 Plan
 
-### Goal
-
-1. Visitors can see a list of available poll questions. That is questions whose publication date has occurred.
-2. Visitors can select on a poll question and see a list of choices. 
-3. The poll question has a starting date (called publication date) that is the first date it is shown.
-4. Any visitor can submit a vote for a choice on a poll question.
-5. Visitors can view the results of voting for a poll question.
+*Goal*: a working django web app that displays a list of poll questions, allows web visitors to select a poll question and vote. The application correctly counts a number of "votes" for each response and displays the results of a selected poll question.
 
 ### Features
+1. Display a page showing a list of current poll questions.
+2. Each poll question has a publication date (starting date) and is not shown before the starting date.
+3. Each poll question has a link to a page displaying the question and a list of choices. A visitor can select a choice to submit a vote, and his vote is recorded.
+4. After voting, a visitor can see the total votes for each choice on a poll question.
+5. Poll questions and choices are saved to a database.
+6. Poll questions are created using the admin interface (no custom interface yet).
 
 ### Evaluation Criteria
 1. Polls home page shows a list pf available polls
@@ -19,5 +19,5 @@
 6. All work is checked in, reviewed and committed to Github.
 
 ### Retrospective
-
+to be added.
 
