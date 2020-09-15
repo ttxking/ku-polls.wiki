@@ -1,6 +1,7 @@
 # Iteration 1 Plan
 
-**Goal**: a working Django web app that displays a list of poll questions, allows web visitors to select a poll question and vote. The application correctly counts a number of "votes" for each response and displays the results of a selected poll question.
+### Goal
+a working Django web app that displays a list of poll questions, allows web visitors to select a poll question and vote. The application correctly counts a number of "votes" for each response and displays the results of a selected poll question.
 
 ### Features
 1. Display a page showing a list of current poll questions.
