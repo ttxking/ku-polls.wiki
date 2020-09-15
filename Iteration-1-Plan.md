@@ -11,6 +11,10 @@ a working Django web app that displays a list of poll questions, allows web visi
 5. Poll questions and choices are saved to a database.
 6. Poll questions are created using the admin interface (no custom interface yet).
 
+### Tasks
+See [Project Board for Iteration 1](/projects/1)
+
+
 ### Evaluation Criteria
 1. Polls home page shows a list pf available polls
 2. Visitor can select a pool and submit a vote for a choice, and his vote is counted correctly.
