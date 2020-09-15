@@ -12,7 +12,7 @@ a working Django web app that displays a list of poll questions, allows web visi
 6. Poll questions are created using the admin interface (no custom interface yet).
 
 ### Tasks
-See [Project Board for Iteration 1](/ttxking/ku-polls/wiki/Iteration-1-Plan)
+See [Project Board for Iteration 1](/ttxking/ku-polls/projects/1)
 
 
 ### Evaluation Criteria
