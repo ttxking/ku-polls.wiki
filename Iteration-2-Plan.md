@@ -6,7 +6,7 @@
 
 
 ### Tasks
-See [Project Board for Iteration 2](/ttxking/ku-polls/projects/1)
+See [Project Board for Iteration 2](/ttxking/ku-polls/projects/2)
 
 ### Evaluation Criteria
 
