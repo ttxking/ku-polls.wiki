@@ -5,7 +5,8 @@
 ### Features
 
 
-### Taks
+### Tasks
+See [Project Board for Iteration 2](/ttxking/ku-polls/projects/1)
 
 ### Evaluation Criteria
 
