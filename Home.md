@@ -3,4 +3,4 @@
 
 * [[Vision Statement]]
 * [[Requirements]]
-* [[KU Polls Features]]
+* [[Iteration 1 Plan]]
