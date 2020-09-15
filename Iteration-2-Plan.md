@@ -1,6 +1,6 @@
 # Iteration 2 Plan
 
-**Goal**: 
+###Goal
 
 ### Features
 
